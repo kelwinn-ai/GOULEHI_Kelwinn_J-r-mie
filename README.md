@@ -1,2 +1,2 @@
-# GOULEHI_Kelwinn_J-r-mie
+# GOULEHI_Kelwinn_Jeremie
 Portfolio data scientist
